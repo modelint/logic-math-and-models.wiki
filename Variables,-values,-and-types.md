@@ -47,3 +47,13 @@ Another way to think about a type is that it imposes a constraint. In our exampl
 A set of operations are defined on any given type. For example, you might define the `toggle` operation on the `Boolean` type to apply the logical NOT operation. So if `time to refuel` holds the value of `true`, `ttr negated = time to refuel.not()` would leave the newly assigned (and implicitly typed) `Boolean` variable `ttr negated` with the value of `false`.
 
 Operations are type specific since `pi.not()` is undefined assuming the type of the `pi` variable is `Rational`.
+
+One common type operation is called a _selector_. A selector operation chooses some value from a type's set.
+
+For example the selector operation `Integer.Select 0()` yields the value `0` from the set of values defined as `Integer`.
+
+#### Math vs. our computing reality
+
+One other note, since we build models that must run on a computing platform, we never assume an infinite range of values. Everything in our world is finite. So a type like `Integer` will have a both a maximum and a minimum value.
+
+Futhermore, the type `Real` is never truely supported, so we stick to `Rational` instead.
