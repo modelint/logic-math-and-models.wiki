@@ -39,3 +39,11 @@ Futhermore, there is no such thing as an empty or unassigned variable. The value
 Now, before you say, 'but my programming language let's me...' There are a whole lot of implementation mechanisms available in your favorite programming languages which are fine (well, maybe).
 
 Here we are sticking to math, logic and implementation independent terminology which is what we use in our models. How you translate those models onto any given platform is better addressed in books like, I don't know, maybe [Models to Code](https://modelstocode.com)
+
+Another way to think about a type is that it imposes a constraint. In our example, the `time to refuel` variable is constrained to only hold one of two values as defined by the Boolean type.
+
+#### One more thing about types
+
+A set of operations are defined on any given type. For example, you might define the toggle operation on the Boolean type which applies the NOT logical operation. So if `time to refuel` holds the value of `true`, you could `ttr negated = time to refuel.not()` would leave the newly assigned (and implicitly typed) Boolean variable `ttr negated` with the value of `false`.
+
+Operations are type specific since `pi.not()` is undefined assuming the type of the `pi` variable is Rational.
