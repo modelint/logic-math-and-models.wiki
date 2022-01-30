@@ -26,7 +26,7 @@ We can update a variable so that it holds a different value. If we say pi = `3.1
 
 #### Type
 
-A _type_ (short for data type) defines a named set of values.
+A _type_ (short for data type) defines a named set of values. You can also use the more mathy term `domain`. We usually don't since we also use that term to mean a `subject matter domain` which is another thing entirely.
 
 For example, the type `Boolean` has two values, `true` and `false`.
 
