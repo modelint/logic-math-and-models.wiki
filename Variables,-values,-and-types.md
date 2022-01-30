@@ -42,7 +42,7 @@ Here we are sticking to math, logic and implementation independent terminology w
 
 Another way to think about a type is that it imposes a constraint. In our example, the `time to refuel` variable is constrained to hold only one of two values as defined by the `Boolean` type.
 
-#### One more thing about types
+#### Type specific operations
 
 A set of operations are defined on any given type. For example, you might define the `toggle` operation on the `Boolean` type to apply the logical NOT operation. So if `time to refuel` holds the value of `true`, `ttr negated = time to refuel.not()` would leave the newly assigned (and implicitly typed) `Boolean` variable `ttr negated` with the value of `false`.
 
