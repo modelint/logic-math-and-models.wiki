@@ -1,4 +1,4 @@
-These are foundational concepts that seem too obvious to be worth mentioning, yet much writing about software engineering and modeling   glide past these terms and then proceed to misuse them with ugly consequences.
+These are foundational concepts that seem too obvious to be worth mentioning, yet much writing about software engineering and modeling   glides past these terms and then proceed to misuse them with ugly consequences.
 
 We won't make that mistake. And we will be referring to variables and values in a lot of different contexts, so here we go:
 
