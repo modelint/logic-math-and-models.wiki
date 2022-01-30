@@ -1,0 +1,1 @@
+These are foundational concepts that seem too obvious to be worth mentioning, yet much writing about software engineering and modeling   skips over these terms and then misuses them.
