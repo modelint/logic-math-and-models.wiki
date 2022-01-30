@@ -11,3 +11,16 @@ For example, `3.14` is a value. You cannot update it. If you want to use `3.1415
 A value can be arbitrarily complex. Here are some other values:
 
 `37.82855148737619 lat, -122.26586362122596 long`  :: GPS Coordinate
+
+'3883 Turquoise Way, Oakland, CA 94609, USA' :: Street Address
+
+In fact, the aggregate contents of an entire database at a given point in time is a potentially very complex value, but a single value nonetheless.
+
+#### Variable
+
+A variable is a named container of a value.
+
+For example, 'pi' might be the name of a variable with an assigned value of `3.14`.
+
+We can update a variable so that it holds a different value. If we say pi = `3.14159` (feel free to substitute your favorite assignment operator such as `:=` or perhaps `pi.update(314159)`) you have assigned a different value to the `pi` variable.
+
