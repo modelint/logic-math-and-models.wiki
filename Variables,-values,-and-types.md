@@ -46,4 +46,4 @@ Another way to think about a type is that it imposes a constraint. In our exampl
 
 A set of operations are defined on any given type. For example, you might define the toggle operation on the Boolean type which applies the NOT logical operation. So if `time to refuel` holds the value of `true`, you could `ttr negated = time to refuel.not()` would leave the newly assigned (and implicitly typed) Boolean variable `ttr negated` with the value of `false`.
 
-Operations are type specific since `pi.not()` is undefined assuming the type of the `pi` variable is Rational.
+Operations are type specific since `pi.not()` is undefined assuming the type of the `pi` variable is `Rational`.
