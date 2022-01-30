@@ -12,7 +12,7 @@ A value can be arbitrarily complex. Here are some other values:
 
 `37.82855148737619 lat, -122.26586362122596 long`  :: GPS Coordinate
 
-'3883 Turquoise Way, Oakland, CA 94609, USA' :: Street Address
+`3883 Turquoise Way, Oakland, CA 94609, USA` :: Street Address
 
 In fact, the aggregate content (all the filled in tables) of an entire database at a given point in time is a potentially very complex value, but a single value nonetheless.
 
