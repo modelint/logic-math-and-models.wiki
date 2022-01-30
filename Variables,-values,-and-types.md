@@ -30,7 +30,7 @@ A _type_ (short for data type) defines a named set of values. You can also use t
 
 For example, the type `Boolean` has two values, `true` and `false`.
 
-Every variable is constrained by a type that determines what values may be assigned to that variable.
+Every variable is constrained by a type determining which values may be assigned to that variable.
 
 So if we have a variable named `time to refuel` of type `Boolean`, we can assign the value `true` or the value `false` to that variable.
 
