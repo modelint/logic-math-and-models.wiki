@@ -54,6 +54,6 @@ For example the selector operation `Integer.Select 0()` yields the value `0` fro
 
 #### Math vs. our computing reality
 
-One other note, since we build models that must run on a computing platform, we never assume an infinite range of values. Everything in our world is finite. So a type like `Integer` will have a both a minimum and a maximum value. The choice of these two values will be platform specific to some extent and from a platform independent perspective, defined to be a wide enough range suitable to whatever system requirements are applicable.
+One other note, since we build models that must run on a computing platform, we never assume an infinite range of values. Everything in our world is finite. So a type like `Integer` will have a both a minimum and a maximum value. The choice of these two values will be platform specific to some extent and, from a platform independent perspective, defined to be a wide enough range suitable to whatever system requirements are applicable.
 
 Futhermore, the type `Real` is never truely supported, so we stick to `Rational` instead.
