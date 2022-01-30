@@ -14,7 +14,7 @@ A value can be arbitrarily complex. Here are some other values:
 
 '3883 Turquoise Way, Oakland, CA 94609, USA' :: Street Address
 
-In fact, the aggregate contents of an entire database at a given point in time is a potentially very complex value, but a single value nonetheless.
+In fact, the aggregate content (all the filled in tables) of an entire database at a given point in time is a potentially very complex value, but a single value nonetheless.
 
 #### Variable
 
@@ -24,3 +24,14 @@ For example, `pi` might be the name of a variable with an assigned value of `3.1
 
 We can update a variable so that it holds a different value. If we say pi = `3.14159` (feel free to substitute your favorite assignment operator such as `:=` or perhaps `pi.update(314159)`) you have assigned a different value to the `pi` variable.
 
+#### Type
+
+A _type_ (short for data type) defines a named set of values.
+
+For example, the type `Boolean` has two values, `true` and `false`.
+
+Every variable is constrained by a type that determines what values may be assigned to that variable.
+
+So if we have a variable named `time to refuel` of type `Boolean`, we can assign the value `true` or the value `false` to that variable.
+
+Futhermore, there is no such thing as an empty or unassigned variable. The values 'true' and 'false' or the only options since that is the asssigned type. 
