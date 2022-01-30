@@ -34,4 +34,6 @@ Every variable is constrained by a type that determines what values may be assig
 
 So if we have a variable named `time to refuel` of type `Boolean`, we can assign the value `true` or the value `false` to that variable.
 
-Futhermore, there is no such thing as an empty or unassigned variable. The values 'true' and 'false' or the only options since that is the asssigned type. 
+Futhermore, there is no such thing as an empty or unassigned variable. The values 'true' and 'false' or the only options since that is the assigned type.
+
+Now, before you say, 'but my programming language let's me...' There are a whole lot of implementation mechanisms available in your favorite programming languages which are fine (well, maybe). Here we are sticking to implementation independent terminology.
