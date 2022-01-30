@@ -20,7 +20,7 @@ In fact, the aggregate contents of an entire database at a given point in time i
 
 A variable is a named container of a value.
 
-For example, 'pi' might be the name of a variable with an assigned value of `3.14`.
+For example, `pi` might be the name of a variable with an assigned value of `3.14`.
 
 We can update a variable so that it holds a different value. If we say pi = `3.14159` (feel free to substitute your favorite assignment operator such as `:=` or perhaps `pi.update(314159)`) you have assigned a different value to the `pi` variable.
 
